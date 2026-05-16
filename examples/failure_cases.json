@@ -1,0 +1,7 @@
+[
+  "The model clicked the wrong coordinate and missed the search bar.",
+  "The agent entered a loop and repeated the same CLICK action three times.",
+  "The model produced early complete while the search result page was not finished.",
+  "The text input contained a typing error.",
+  "The coordinate offset caused the agent to click a product card instead of the search box."
+]

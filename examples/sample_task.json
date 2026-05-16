@@ -1,0 +1,7 @@
+{
+  "task": "Search for coffee in a shopping app and stop when the search result page appears.",
+  "screen_description": "Home page with a search bar at the top and several product cards. No success signal yet.",
+  "history": [
+    "OPEN(app=\"ShoppingApp\")"
+  ]
+}
